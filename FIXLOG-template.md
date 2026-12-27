@@ -1,4 +1,4 @@
-# Fix log
+# Task 2: Bug-Fix Sprint with a Fix Log
 
 One row per ticket, in ticket order. Every ticket gets a status, including the ones you do not change.
 
